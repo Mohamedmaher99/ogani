@@ -1,0 +1,20 @@
+@use "./sass/helpers/variabels" as *;
+@use "./sass/components/forms" as *;
+@use "./sass/components/buttons" as *;
+@use "./sass/components/titles" as*;
+@use "./sass/layout/navbar" as *;
+@use "./sass/layout/subnavbar" as *;
+@use "./sass/components/header" as *;
+@use "./sass/components/icons" as *;
+@use "./sass/layout/footer" as *;
+@use "./sass/layout/menu" as *;
+@use "./sass/layout/theblog" as *;
+@use "./sass/pages/globalPage" as*;
+@use "./sass/pages/home" as*;
+@use "./sass/pages/shop" as *;
+@use "./sass/pages/shopdetails" as *;
+@use "./sass/pages/shopCart" as *;
+@use "./sass/pages/checkout" as *;
+@use "./sass/pages/blogdetailes" as *;
+@use "./sass/pages/contact" as * ;
+

@@ -1,0 +1,152 @@
+@use "../helpers/variabels" as*;
+@use "../helpers/mixins" as *;
+
+/*start main cart*/
+.main-cart {
+    .container {
+        table {
+            th {
+                border-bottom: 1px solid $borderColor;
+                padding: 35px 0px;
+                font-weight: 700px !important;
+                color: $blackColor2 !important;
+                font-size: 20px;
+            }
+
+            td {
+                border-bottom: 1px solid $borderColor;
+                padding: 35px 0px;
+                font-weight: 700px !important;
+                color: $blackColor2 !important;
+                font-size: 20px;
+            }
+
+            span {
+                font-size: 20px;
+                font-weight: 400;
+                text-transform: capitalize;
+            }
+
+            .quantaty {
+                background-color: #F3F6FA;
+            }
+
+        }
+
+        .discount-total {
+            .discount-coupon {
+                span {
+                    font-size: 25px;
+                }
+
+                @include mobile() {
+                    width: 100% !important;
+                }
+
+                @include midscreen() {
+                    width: 100% !important;
+                }
+            }
+
+            .cart-total {
+                background-color: #F3F6FA;
+                padding: 20px;
+
+                @include mobile() {
+                    width: 100% !important;
+                    margin-top: 15px;
+                }
+
+                @include midscreen() {
+                    width: 100% !important;
+                    margin-top: 20px;
+                }
+
+                span {
+                    font-size: 18px;
+                }
+
+                h4 {
+                    color: $redColor;
+                }
+
+                h3 {
+                    font-size: 20px;
+                    font-weight: 700;
+                }
+            }
+
+            @include mobile() {
+                display: flex !important;
+                flex-direction: column !important;
+            }
+
+            @include midscreen() {
+                display: flex !important;
+                flex-direction: column !important;
+            }
+
+            .coupon-button {
+                @include mobile() {
+                    display: flex !important;
+                    flex-direction: column !important;
+                }
+
+                ;
+            }
+        }
+
+        .con-updat {
+            @include mobile() {
+                display: flex !important;
+                flex-direction: column !important;
+            }
+
+            button {
+                background-color: #F3F6FA;
+
+                font: {
+                    size: 18px;
+                    weight: 500;
+                }
+
+                text-transform: uppercase;
+                padding: 10px 20px;
+                color: $grayColor;
+                margin-bottom: 15px;
+            }
+        }
+
+        .discount-coupon {
+            button {
+                font-size: 12px;
+                letter-spacing: 4px;
+                background-color: #6f6f6f;
+                height: 40px;
+                text-transform: uppercase;
+                padding: 0px 20px;
+                color: $whiteColor;
+            }
+            input {
+                padding: 0px 25px;
+                @include mobile() {
+                    width: 100% !important;
+                    margin: {
+                        bottom: 10px;
+                        right: 0px !important;
+                    }
+                }
+            }
+        }
+
+        .cart-total {
+            button {
+                background-color: $greenColor;
+                color: $whiteColor;
+                text-transform: uppercase
+            }
+        }
+    }
+}
+
+/*end main cart*/

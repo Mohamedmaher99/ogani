@@ -1,0 +1,26 @@
+@use "../helpers/variabels" as *;
+@use "../helpers/mixins" as *;
+
+
+.common-icon {
+    position: absolute;
+    bottom: 10%;
+    width: 100%;
+
+    .icon-style {
+        @include circle($whiteColor, 40px, 40px, 50%);
+        transition: transform 0.3s linear;
+
+        &:hover {
+            background-color: $greenColor !important;
+            color: $whiteColor !important;
+            transform: rotate(360deg);
+        }
+
+        .i-style {
+            font-size: 14px;
+        }
+    }
+}
+
+/*========================*/

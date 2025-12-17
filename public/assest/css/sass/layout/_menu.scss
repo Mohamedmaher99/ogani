@@ -1,0 +1,59 @@
+@use "../helpers/variabels" as *;
+@use "../helpers/mixins" as *;
+@use "../layout/navbar" as *;
+/*start menu*/
+.menu {
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 300px;
+    background-color: $whiteColor;
+    z-index: 2000;
+
+    .container {
+        .menu-cart {
+            ul {
+                li {
+                    a {
+                        position: relative;
+
+                        i {
+                            font-size: 15px;
+                            color: #1c1c1c;
+                        }
+
+                        span {
+                            @extend %cart;
+                        }
+                    }
+                }
+            }
+
+            .items {
+                h3 {
+                    font-weight: 800;
+                }
+
+                span {
+                    font-size: 14px;
+                    font-weight: 600;
+                }
+            }
+        }
+        .menu-pages {
+            ul {
+                hr {
+                    margin: 16px 0px !important;
+                }
+
+                li {
+                    a {
+                        @include font(15px,#1c1c1c,700,capitalize);
+                    }
+                }
+            }
+        }
+    }
+}
+/*end menu*/

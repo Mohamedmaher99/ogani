@@ -1,0 +1,46 @@
+@use "../helpers/variabels" as *;
+@use "../helpers/mixins" as *;
+/*start the blog section*/
+.the-blog {
+    .container {
+        ul {
+            li {
+                font-size: 16px;
+                color: #b2b2b2;
+            }
+        }
+        h5 {
+            a {
+                font-size: 19px;
+                font-weight: 700;
+                color: $blackColor2 !important;
+            }
+        }
+        p {
+            font-size: 15px;
+            font-family: "Cairo", sans-serif;
+            color: #6f6f6f;
+            font-weight: 400;
+        }
+        .read_more{
+            height: 40px;
+            @include border(1px,solid,$borderColor);
+            border-radius: 20px;
+            text-transform: uppercase;
+        }
+        .num-button{
+            button{
+                height: 35px;
+                width: 35px;
+                @include border(1px,solid,$borderColor);
+                color:$grayColor;
+                font-weight: 500;
+                &:hover{
+                    background-color: $greenColor;
+                    color: $whiteColor;
+                }
+            }
+        }
+    }
+}
+/*end the blog section*/

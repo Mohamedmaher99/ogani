@@ -1,0 +1,43 @@
+@mixin font ($size,$color,$weight,$transform){
+    font-size: $size;
+    color: $color;
+    font-weight: $weight;
+    text-transform: $transform;
+}
+@mixin circle($bgColor,$width,$height,$radius){
+    background-color: $bgColor;
+    width: $width;
+    height: $height;
+    border-radius:$height;
+
+}
+
+@mixin border($size,$line,$color){
+    border-width: $size;
+    border-style: $line;
+    border-color: $color;
+}
+
+@mixin displaycenter(){
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin mobile(){
+    @media only screen and (max-width:767px){
+        @content;
+    }
+}
+@mixin midscreen(){
+    @media only screen and (min-width:768px) and (max-width:1023px){
+        @content;
+    }
+    
+}
+@mixin largscreen(){
+    @media only screen and (min-width:1024px) {
+        @content;
+    }
+}
+

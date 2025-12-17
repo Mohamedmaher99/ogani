@@ -1,0 +1,8 @@
+@use "../helpers/variabels" as *;
+@use "../helpers/mixins" as *;
+.main-button{
+    background-color: $greenColor;
+    @include font(17px, $whiteColor, 800, uppercase);
+    height: 45px;
+    padding: 0px 18px;
+}

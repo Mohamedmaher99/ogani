@@ -1,0 +1,33 @@
+@use "..//helpers/variabels" as *;
+@use "../helpers/mixins" as *;
+/*start header in pages*/
+.all-header{
+    background-image: url(/assest/img/breadcrumb.jpg);
+    height:200px;
+    background-position: center center;
+    background-size: cover;
+    h2{
+        @include font(46px,$whiteColor,700,capitalize);
+    }
+    a{
+        @include font(16px,$whiteColor,700,capitalize);
+        position: relative;
+        &::after{
+            content: "";
+            position: absolute;
+            width: 12px;
+            height: 1px;
+            background-color: $whiteColor;
+            right: -15px;
+            top: 60%;
+        }
+    }
+    
+    span{
+        font-size: 16px;
+        color: $whiteColor;
+        text-transform: capitalize;
+        font-weight: 400 !important;
+    }
+}
+/*end header in pages*/

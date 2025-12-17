@@ -1,0 +1,185 @@
+@use "../helpers/variabels" as *;
+@use "../helpers/mixins" as *;
+@use "../pages/globalPage" as *;
+
+/*start side bar*/
+%slide-button {
+    font-size: 18px;
+    height: 30px;
+    width: 30px;
+    @include border(1px, solid, $borderColor);
+    text-align: center;
+    background-color: #F3F6FA;
+}
+
+$button-colors: (
+    "btn-white" white "white",
+    "btn-orange" orange "gray",
+    "btn-red" red "red",
+    "btn-black" black "black",
+    "btn-blue" blue "blue",
+    "btn-green" green "green",
+);
+
+
+.side-bar {
+    .container {
+        h4 {
+            font: {
+                size: 24px;
+                weight: 700;
+            }
+        }
+
+        .department {
+            ul {
+                li {
+                    margin-bottom: 10px !important;
+
+                    a {
+                        font-size: 16px;
+                        color: $blackColor2;
+                    }
+                }
+            }
+        }
+
+        .colors {
+            @each $btn, $color , $name in $button-colors {
+                .#{$btn} {
+                    position: relative;
+                    @include displaycenter();
+                    @include circle(#{$color}, 10px, 10px, 50%);
+                    margin-bottom: 20px;
+                    margin-right: 35px;
+
+                    &::before {
+                        content: "#{$name}";
+                        position: absolute;
+                        font-size: 16px;
+                        color: #333333;
+                        text-transform: capitalize;
+                        width: 100%;
+                        margin-left: 45px;
+                    }
+                }
+            }
+
+        }
+
+        .popular-size {
+            button {
+                font-size: 12px;
+                color: #6f6f6f;
+                padding: 8px 25px;
+                background: #f5f5f5;
+                margin-bottom: 20px;
+            }
+        }
+
+
+
+        .Latest-Products {
+            .slide-prev {
+                @extend %slide-button;
+            }
+
+            .slide-next {
+                @extend %slide-button;
+            }
+        }
+    }
+}
+
+/*end side bar*/
+
+/*start sale off*/
+.sale-off {
+    .container {
+        .slide-content {
+            position: relative;
+            width: 100%;
+
+            &:hover {
+                .common-icon {
+                    display: flex;
+                }
+            }
+
+            img {
+                width: 100% !important;
+            }
+
+            span {
+                font-size: 14px;
+                color: #b2b2b2;
+            }
+
+            h5 {
+                font-size: 18px;
+                text-transform: capitalize;
+            }
+
+            .price {
+                font-size: 18px;
+                color: #1c1c1c;
+                font-weight: 700;
+
+                span {
+                    text-decoration: line-through;
+                }
+            }
+
+            .common-icon {
+                display: none;
+                top: 50%;
+            }
+        }
+    }
+}
+
+/*end sale off*/
+
+/*start proudcts*/
+.proudcts {
+    border-top: 1px solid rgba(0, 0, 0, 0.179);
+    .container {
+        .topp {
+            @include mobile() {
+                display: flex !important;
+                flex-direction: column !important;
+            }
+
+            .sotr-by {
+                span {
+                    font-size: 16px;
+                    color: #6f6f6f;
+                    text-transform: capitalize;
+                    font-weight: 400;
+                }
+            }
+
+            .found {
+                h6 {
+                    font-size: 16px;
+                    color: #b2b2b2;
+                }
+
+                @include mobile() {
+                    margin: 15px 0px;
+                }
+            }
+            .iconss {
+                .gridd,
+                .listt {
+                    font-size: 24px !important;
+                    color: #b2b2b2 !important;
+                }
+            }
+        }
+
+        @extend .shop-img;
+    }
+}
+
+/*end proudcts*/

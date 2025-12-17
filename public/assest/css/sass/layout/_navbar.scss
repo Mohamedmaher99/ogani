@@ -1,0 +1,156 @@
+@use "../helpers/variabels" as*;
+@use "../helpers/mixins" as *;
+
+/*start navbar*/
+%cart {
+    position: absolute;
+    top: 0px;
+    @include circle($greenColor, 13px, 13px, 50%);
+    line-height: 13px;
+
+    font: {
+        size: 10px;
+        weight: 700;
+    }
+
+    color:$whiteColor;
+}
+
+.Nav {
+    @include mobile() {
+        padding: 30px 0px !important;
+    }
+
+    .container {
+        @include mobile() {
+            width: 100% !important;
+        }
+
+        @include midscreen() {
+            width: 100% !important
+        }
+
+        .logo {
+            .bars {
+                padding: 10px;
+                @include border(1px, solid, $blackColor);
+
+                .bar {
+                    font-size: 30px;
+                }
+
+                @include mobile() {
+                    display: block !important;
+                }
+
+                @include midscreen() {
+                    display: block !important;
+                }
+
+
+            }
+        }
+
+        .pages {
+            @include mobile() {
+                display: none;
+            }
+
+            @include midscreen() {
+                display: none !important;
+            }
+
+            li {
+                margin-right: 50px;
+
+                a {
+                    padding: 15px 0px;
+                    @include font(14px, $blackColor, 800, uppercase);
+                    letter-spacing: 2px;
+
+                    &:hover {
+                        color: $greenColor;
+                    }
+                }
+
+                &.pags {
+                    position: relative;
+                    transition: all 0.5s linear;
+
+                    .pages-link {
+                        width: 180px !important;
+                        height: fit-content;
+                        background-color: rgb(34, 34, 34);
+                        position: absolute;
+                        width: 100%;
+                        z-index: 999999999;
+                        top: 30px;
+                        display: none;
+
+                        a {
+                            color: $whiteColor;
+
+                            font: {
+                                size: 14px;
+                                weight: 400;
+                            }
+
+                            text-transform: capitalize;
+
+                            &:hover {
+                                color: $greenColor;
+                            }
+                        }
+                    }
+                }
+            }
+
+        }
+
+        .items {
+            span {
+                font-size: 14px;
+                color: $grayColor;
+            }
+
+            h3 {
+                font-weight: 700;
+                color: $blackColor;
+            }
+        }
+
+        .cart {
+            @include mobile() {
+                @include displaycenter();
+                margin: 10px 0px;
+            }
+
+            @include midscreen() {
+                @include displaycenter();
+                margin: 10px 0px;
+            }
+
+            ul {
+                li {
+                    margin-right: 25px;
+
+                    a {
+                        color: $blackColor;
+                        font-size: 19px;
+                        position: relative;
+                    }
+
+                    .num-heart {
+                        @extend %cart;
+                    }
+
+                    .num-cart {
+                        @extend %cart
+                    }
+                }
+            }
+        }
+    }
+}
+
+/*end navbar*/

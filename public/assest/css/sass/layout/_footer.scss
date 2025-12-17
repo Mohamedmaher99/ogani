@@ -1,0 +1,82 @@
+@use "../helpers/variabels" as *;
+@use "../helpers/mixins" as *;
+
+/*start footer */
+.footer {
+    background-color: #F3F6FA;
+    height: 400px;
+
+    @include mobile() {
+        height: fit-content !important;
+        padding: 30px 5px;
+    }
+
+    @include midscreen() {
+        height: fit-content !important;
+        padding: 30px 5px;
+    }
+
+    .container {
+        h6 {
+            font-weight: 700;
+            color: $blackColor2;
+        }
+
+        a {
+            color: $blackColor2 !important;
+            font-size: 14px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: $blackColor2;
+            font-size: 14px;
+        }
+
+        .logo {
+            ul {
+                li {
+                    font-size: 16px;
+                    color: $blackColor2 !important;
+                }
+            }
+        }
+
+        .logo,
+        .email,
+        .useful-lins {
+            @include mobile() {
+                margin-top: 30px;
+            }
+        }
+
+        input {
+            position: relative;
+        }
+
+        .main-button {
+            position: absolute;
+            right: 0px;
+            height: 43px !important;
+        }
+        .social {
+            ul {
+                li {
+                    @include circle($whiteColor, 40px, 40px, 50%);
+                    @include displaycenter();
+                    font-size: 14px;
+
+                    &:hover {
+                        background-color: $greenColor;
+                        color: $whiteColor;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/*end footer */

@@ -1,0 +1,202 @@
+@use "../helpers/variabels" as *;
+@use "../helpers/mixins" as *;
+
+/*start header section*/
+.homeHeader {
+    background-image: url(/assest/img/hero/banner.jpg);
+    height: 450px;
+    background-position: center center;
+    background-size: cover;
+
+    .container {
+        span {
+            color: $greenColor ;
+            letter-spacing: 4px;
+
+        }
+
+        h2 {
+            @include font(45px, $blackColor, 700, capitalize);
+            line-height: 52px;
+        }
+
+        p {
+            @include font(16px, $grayColor, 400, capitalize);
+            font-family: "Cairo", sans-serif;
+            line-height: 26px;
+        }
+
+        a {
+            background-color: $greenColor;
+            @include font(14px, $whiteColor, 700, uppercase);
+            letter-spacing: 2px;
+
+        }
+    }
+}
+/*end header section*/
+
+/*start slide home*/
+%slide-next-prev {
+    @include border(1px, solid, #ebebeb);
+    @include displaycenter();
+    position: absolute;
+    z-index: 10 !important;
+    background-color: $whiteColor;
+    padding: 18px 10px;
+    top: 40%;
+    font-size: 25px;
+}
+
+.slide-home {
+    position: relative;
+
+    @include mobile() {
+        margin-bottom: 120px !important;
+    }
+
+    .container {
+        position: relative;
+
+        .row {
+            position: relative;
+
+            img {
+                @include mobile() {
+                    width: 100% !important;
+                }
+
+            }
+
+            .slide-prev {
+                @extend %slide-next-prev;
+                left: -20px;
+
+                @include mobile() {
+                    left: 40% !important;
+                    top: 105% !important;
+                }
+            }
+
+            .slide-next {
+                @extend %slide-next-prev;
+                right: -5px;
+
+                @include mobile() {
+                    position: absolute;
+                    right: 40% !important;
+                    top: 105% !important;
+
+                }
+            }
+        }
+    }
+}
+
+/*end slide home*/
+
+/*start Featured section*/
+
+.Featured-section {
+    .container {
+        .featu-button {
+            ul {
+                @include mobile() {
+                    display: flex !important;
+                    flex-wrap: wrap !important;
+                    width: 100% !important;
+                }
+
+                li {
+                    font-size: 18px;
+                    color: $blackColor2;
+                    text-transform: capitalize;
+                    position: relative !important;
+                    text-align: center;
+
+                    &.active::after {
+                        content: "";
+                        position: absolute;
+                        bottom: -5px;
+                        right: 0%;
+                        width: 100%;
+                        height: 2px;
+                        background-color: $greenColor;
+                    }
+
+                    @include mobile() {
+                        margin-right: 10px;
+                        margin-top: 5px;
+                    }
+                }
+
+            }
+        }
+
+        .feat-img {
+            h6 {
+                font-size: 16px;
+
+                a {
+                    color: #252525;
+                }
+            }
+
+            h5 {
+                font-size: 17px;
+                color: #252525;
+                font-weight: 700;
+            }
+
+            .img-content {
+                position: relative;
+            }
+
+        }
+    }
+}
+
+/*end Featured section*/
+
+/*satrt all proudcts section*/
+%slide-button {
+    font-size: 18px;
+    height: 30px;
+    width: 30px;
+    @include border(1px, solid, $borderColor);
+    text-align: center;
+    background-color: #F3F6FA;
+
+}
+.all-proudcts {
+    .container {
+        h4 {
+            font-weight: 700;
+            color: $blackColor2;
+            font-size: 20px;
+        }
+
+        @for $i from 1 through 3 {
+            .slide-prev#{$i} {
+                @extend %slide-button;
+            }
+
+            .slide-next#{$i} {
+                @extend %slide-button;
+            }
+        }
+
+        h6 {
+            font-size: 16px;
+        }
+
+        span {
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+    }
+}
+
+/*end all proudcts section*/
+

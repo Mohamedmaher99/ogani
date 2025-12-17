@@ -1,0 +1,190 @@
+@use "../helpers/variabels" as *;
+@use "../helpers/mixins" as *;
+@use "../pages/globalPage" as *;
+
+/*start main section*/
+.main-section {
+    .container {
+        .right-slide {
+            h3 {
+                @include font(30px, $blackColor, 700, capitalize)
+            }
+
+            .rate {
+                span {
+                    font-weight: 400;
+                    color: $redColor;
+                }
+
+                ul {
+                    li {
+                        .starr {
+                            color: #EDBB0E;
+                        }
+                    }
+                }
+            }
+
+            .price {
+                h5 {
+                    font-size: 30px;
+                    font-weight: 600;
+                    color: $redColor;
+                }
+            }
+
+            .info {
+                p {
+                    color: $grayColor;
+                }
+            }
+
+            .addto-cart {
+                .incr-decr {
+                    background-color: #F3F6FA;
+                }
+
+                .incr-decr {
+                    button {
+                        font-size: 22px;
+                    }
+
+                    span {
+                        font-size: 22px;
+                    }
+                }
+
+                .heart {
+                    button {
+                        background-color: #F3F6FA;
+                    }
+                }
+
+                .cartt {
+                    .main-button {
+                        font-weight: 800;
+                        height: 100% !important;
+
+                        @include mobile() {
+                            font-weight: 500;
+                            padding: 15px !important;
+                        }
+
+                        @include midscreen() {
+                            font-weight: 500;
+                            padding: 15px !important;
+                        }
+                    }
+                }
+            }
+
+            .details {
+                h4 {
+                    font-weight: 700;
+                }
+
+                span {
+                    font-weight: 400;
+
+                    &.sp-red {
+                        color: $redColor;
+                    }
+                }
+            }
+            .heart {
+                i {
+                    font-size: 22px;
+                    background-color: transparent;
+                }
+            }
+        }
+    }
+}
+
+/*end main section*/
+
+/*start proudct information*/
+.pro-info {
+    .container {
+        .section-buuton {
+            position: relative;
+
+            &::after {
+                content: "";
+                position: absolute;
+                left: 100%;
+                top: 50%;
+                height: 1px;
+                width: 100%;
+                background-color: #dee2e6;
+
+                @include mobile() {
+                    display: none;
+                }
+
+            }
+
+            &::before {
+                content: "";
+                position: absolute;
+                right: 100%;
+                top: 50%;
+                height: 1px;
+                width: 100%;
+                background-color: #dee2e6;
+
+                @include mobile() {
+                    display: none;
+                }
+            }
+
+            .buut-center {
+                @include mobile() {
+                    margin: 0px 20px !important;
+                }
+            }
+
+            button {
+                font-size: 16px;
+                color: #999999;
+                font-weight: 700;
+
+                &.active {
+                    font-size: 16px;
+                    color: $blackColor;
+                    font-weight: 700;
+
+                }
+            }
+        }
+
+        .pro-info-txt {
+            h6 {
+                color: $blackColor2;
+
+                font: {
+                    size: 16px;
+                    weight: 700;
+                }
+            }
+
+            p {
+                color: #666666;
+                font-size: 16px;
+                font-weight: 400;
+            }
+        }
+    }
+}
+
+/*end proudct information*/
+
+/*start relat pro*/
+.relat-pro {
+    .container {
+        @extend .shop-img;
+    }
+
+}
+
+/*end relat pro*/

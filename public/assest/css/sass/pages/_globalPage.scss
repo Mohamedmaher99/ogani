@@ -1,0 +1,50 @@
+@use "../helpers/variabels" as *;
+body{
+    a{
+        text-decoration: none !important;
+    }
+    cursor: pointer;
+    h2{
+        font-weight: 700;
+        color: $blackColor;
+    }
+    span{
+        font-size: 15px;
+        font-weight: 700;
+    }
+    .container{
+        max-width: 1170px !important;
+    }
+    h1,h2,h3,h4,h5,h6{
+        font-family: "Cairo", sans-serif;
+        color: $blackColor2;
+    }
+    .shop-img{
+            h6 {
+                font-size: 16px;
+
+                a {
+                    color: #252525;
+                }
+            }
+
+            h5 {
+                font-size: 17px;
+                color: #252525;
+                font-weight: 700;
+            }
+
+            .img-content {
+                position: relative;
+                &:hover{
+                    .common-icon{
+                        display: flex;
+                    }
+                }
+            }
+            .common-icon{
+                display: none;
+            }
+        }
+    
+}

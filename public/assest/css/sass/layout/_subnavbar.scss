@@ -1,0 +1,178 @@
+@use "../helpers/variabels" as *;
+@use "../helpers/mixins" as *;
+
+/*start subnav*/
+
+.sub-nav {
+    @include mobile() {
+        padding: 0px !important;
+    }
+
+    @include midscreen() {
+        padding: 0px !important;
+    }
+
+    .container {
+        @include mobile() {
+            width: 100% !important;
+        }
+
+        @include midscreen() {
+            width: 100% !important;
+        }
+
+        .tilte {
+            .content {
+                background-color: $greenColor ;
+                border-radius: 2px;
+
+                .barss {
+                    font-size: 16px;
+                    color: $whiteColor;
+                }
+
+                h2 {
+                    font: {
+                        size: 17px;
+                    }
+
+                    color: $whiteColor;
+                }
+
+                .down {
+                    font-size: 17px;
+                    color: $whiteColor;
+
+                    @include mobile() {
+                        margin-left: auto;
+
+                    }
+
+                    @include midscreen() {
+                        margin-left: auto;
+                    }
+                }
+            }
+
+        }
+
+        .phone {
+            @include mobile() {
+                margin: 0px !important;
+            }
+
+            @include midscreen() {
+                margin: 25px 0px;
+            }
+
+            .phone-number {
+                span {
+                    color: $grayColor;
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 1.2;
+                }
+            }
+            .phone-icon {
+                @include circle(#f5f5f5, 50px, 50px, 50%);
+                color: $greenColor;
+            }
+        }
+
+        .menuu {
+            transition: height 0.5s linear;
+            @include border(1px, solid, $borderColor);
+
+            ul {
+                li {
+                    padding: 4px 0px;
+                }
+
+                a {
+                    font-size: 16px;
+                    color: #1c1c1c;
+                    line-height: 39px;
+                    text-transform: capitalize;
+
+                }
+            }
+        }
+
+        .headerr {
+            @include mobile() {
+                width: 100% !important;
+            }
+
+            @include midscreen() {
+                width: 100% !important;
+            }
+        }
+
+        .search-buton {
+            position: absolute;
+            right: 0px;
+            height: 100%;
+        }
+
+        .search-phone {
+            @include mobile() {
+                display: block !important;
+            }
+
+            .search {
+                border: 1px solid #ebebeb;
+                border-radius: 2px;
+                position: relative;
+
+                @include mobile() {
+                    width: 100% !important;
+                    margin: 25px 0px !important;
+                }
+
+                @include midscreen() {
+                    width: 500px !important;
+                    margin: 25px 0px !important;
+                    margin-right: 35px !important;
+                }
+
+                .all-categ {
+                    position: relative;
+
+                    @include mobile() {
+                        display: none !important;
+                    }
+
+                    h2 {
+                        font: {
+                            size: 18px;
+                        }
+
+                        color: $blackColor;
+                    }
+
+                    .angle-down {
+                        font-size: 15px;
+                    }
+                }
+
+                .line {
+                    height: 30px;
+                    width: 1px;
+                    background: #000000;
+                    opacity: 0.1;
+
+                    @include mobile() {
+                        display: block !important;
+                    }
+                }
+
+                input {
+                    height: 100%;
+                    border: none !important;
+                }
+            }
+        }
+    }
+}
+
+/*end subnav*/
